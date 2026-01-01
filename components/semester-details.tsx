@@ -11,15 +11,19 @@ interface Subject {
 }
 
 const mockSemester = {
-  name: "Spring 2025",
-  startDate: "2025-01-15",
-  endDate: "2025-05-15",
+  name: "IV VIT SY",
+  startDate: "2025-01-05",
+  endDate: "2025-05-04",
   subjects: [
-    { name: "Data Structures", credits: 3 },
-    { name: "Web Development", credits: 4 },
-    { name: "Database Design", credits: 3 },
-    { name: "Algorithms", credits: 3 },
-    { name: "Software Engineering", credits: 3 },
+    { name: "Object Oriented Programming", credits: 4 },
+    { name: "Database Management System", credits: 3 },
+    { name: "Software management & Project Management", credits: 3 },
+    { name: "MDM", credits: 3 },
+    { name: "Automata Theory", credits: 2 },
+    { name: "EDI", credits: 2 },
+    { name: "HSS", credits: 2 },
+    { name: "Design Thinking", credits:1 },
+    { name: "Reasoning and Aptitude", credits: 1 },
   ],
 }
 
@@ -37,7 +41,7 @@ export default function SemesterDetails() {
       <Card className="h-full bg-card border-border hover:border-primary/50 transition-all duration-300 animate-slide-up-sm">
         <CardHeader>
           <CardTitle className="text-foreground">{mockSemester.name}</CardTitle>
-          <CardDescription>Jan 15 - May 15 · {daysElapsed} days elapsed</CardDescription>
+          <CardDescription>Jan 05 -  May 04 · {daysElapsed} days elapsed</CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">
           <div className="space-y-2">
